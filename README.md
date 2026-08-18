@@ -1,2 +1,1 @@
-# cs-portfolio
-Portfolio for SNHU Computer Science projects
+Update README portfolio
