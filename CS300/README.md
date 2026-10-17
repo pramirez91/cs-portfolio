@@ -1,4 +1,4 @@
-#CS 300-Data-Structures and Algorithms
+# CS 300-Data-Structures and Algorithms
 ## Course Reflection
 ### What was the problem you were solving in the projects for this course?
 In this course, I developed an advising assistance program for the Computer Science department at ABCU. The goal was to create a program that could load course information, display a list of courses in alphanumeric order, and show the prerequisites for a selected course. In Project One, I evaluated different data structures to determine which would best organize and retrieve course information. In Project Two, I applied what I learned to develop a working C++ program.
