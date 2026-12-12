@@ -1,6 +1,8 @@
 # 👨‍💻 Pedro Ramirez's Computer Science Portfolio
 
-Welcome to my Computer Science portfolio. This repository contains projects completed throughout my Bachelor of Science in Computer Science at **Southern New Hampshire University (SNHU)**. This portfolio showcases my growth in programming, software development, Agile methodologies, and problem-solving.
+Welcome to my Computer Science portfolio. This repository contains projects completed throughout my Bachelor of Science in Computer Science at **Southern New Hampshire University (SNHU)**, with a concentration in Project Management.
+
+This portfolio showcases my growth in programming, software engineering, database management, software security, Agile methodologies, and problem-solving.
 
 ---
 
@@ -10,7 +12,10 @@ Welcome to my Computer Science portfolio. This repository contains projects comp
 
 **Project:** Chada Tech Clock
 
+[View Course Artifacts](./CS210)
+
 **Skills Learned**
+
 - C++
 - Object-Oriented Programming (OOP)
 - Modular Design
@@ -22,6 +27,8 @@ Welcome to my Computer Science portfolio. This repository contains projects comp
 ## CS 250 – Software Development Lifecycle
 
 **Artifact:** Sprint Review and Retrospective
+
+[View Course Artifacts](./CS250)
 
 ### Portfolio Reflection
 
@@ -39,27 +46,126 @@ Being a good team member means communicating effectively, collaborating with oth
 
 ---
 
-# 🛠 Technical Skills
+## CS 300 – Data Structures and Algorithms
 
-- C++
-- Git & GitHub
-- Agile Scrum
-- Software Development Life Cycle (SDLC)
-- Object-Oriented Programming
-- Software Testing
-- Team Collaboration
+**Project:** Academic Advising Assistance Program
+
+[View Course Artifacts and Reflection](./CS300)
+
+**Skills Learned**
+
+- Data Structures and Algorithms
+- Algorithm Analysis
+- Searching and Sorting
+- Computational Efficiency
+- C++ Programming
 
 ---
 
-# 🚀 Future Courses
+## CS 305 – Software Security
+
+[View Course Artifacts and Reflection](./CS305)
+
+**Skills Learned**
+
+- Secure Software Development
+- Vulnerability Assessment
+- Software Security Best Practices
+- Risk Identification and Mitigation
+
+---
+
+## CS 320 – Software Test, Automation, and QA
+
+[View Course Artifacts and Reflection](./CS320)
+
+**Skills Learned**
+
+- Software Testing
+- Test Automation
+- Quality Assurance
+- Requirements Validation
+- Software Reliability
+
+---
+
+## CS 340 – Client/Server Development
+
+**Project:** Grazioso Salvare Dashboard
+
+[View Course Artifacts and Portfolio Reflection](./CS340)
+
+Developed an interactive client/server dashboard using Python, MongoDB, Dash, and a reusable CRUD module to support search-and-rescue animal selection.
+
+The dashboard includes database-driven rescue filters, an interactive data table, breed distribution visualizations, and a geolocation map.
+
+**Skills Learned**
+
+- Python Programming
+- MongoDB and NoSQL Databases
+- CRUD Operations
+- Client/Server Architecture
+- Model-View-Controller (MVC)
+- Interactive Dashboard Development
+- Data Visualization
+- Database Authentication
+- Modular and Reusable Software Design
+
+---
+
+# 🛠 Technical Skills
+
+### Programming Languages
+
+- C++
+- Python
+- Java
+
+### Database Management
+
+- SQL
+- MongoDB
+- NoSQL Databases
+- CRUD Operations
+- Database Indexing
+
+### Software Engineering
+
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Software Development Life Cycle (SDLC)
+- Secure Software Development
+- Software Testing and Quality Assurance
+- Modular Programming
+- Client/Server Development
+
+### Tools and Technologies
+
+- Git & GitHub
+- Eclipse
+- Jupyter Notebook
+- Codio
+- Dash
+- Plotly
+- pandas
+- PyMongo
+
+### Project Management and Leadership
+
+- Agile Scrum
+- Requirements Analysis
+- Risk Management
+- Team Collaboration
+- Continuous Improvement
+- Production and Operations Management
+
+---
+
+# 🚀 Future Portfolio Additions
 
 As I continue through the SNHU Computer Science program, I will add projects from:
 
 - CS 230 – Operating Platforms
-- CS 300 – Data Structures and Algorithms
-- CS 305 – Software Security
-- CS 320 – Software Test, Automation, and QA
-- CS 340 – Client/Server Development
 - CS 360 – Mobile Architecture and Programming
 - CS 370 – Current and Emerging Trends in Computer Science
 - CS 465 – Full Stack Development
@@ -69,4 +175,14 @@ As I continue through the SNHU Computer Science program, I will add projects fro
 
 ## 📫 About Me
 
-I am currently pursuing a Bachelor of Science in Computer Science at Southern New Hampshire University while working full-time as a Production Manager. My interests include software engineering, artificial intelligence, automation, and project management. This portfolio will continue to grow as I complete new coursework and personal projects.
+I am currently pursuing a Bachelor of Science in Computer Science at Southern New Hampshire University while working full-time as a Production Manager in the semiconductor manufacturing industry.
+
+My interests include software engineering, artificial intelligence, automation, data analytics, and project management. I am particularly interested in applying computer science principles to manufacturing operations, process optimization, and data-driven decision-making.
+
+My goal is to combine my technical education with my professional leadership experience to develop practical technology solutions that improve operational efficiency and support organizational objectives.
+
+This portfolio will continue to grow as I complete new coursework and personal projects.
+
+---
+
+*One class, one term, one degree at a time.*
