@@ -2,7 +2,7 @@
 
 Welcome to my Computer Science portfolio. This repository contains projects completed throughout my Bachelor of Science in Computer Science at **Southern New Hampshire University (SNHU)**, with a concentration in Project Management.
 
-This portfolio showcases my growth in programming, software engineering, database management, software security, Agile methodologies, and problem-solving.
+This portfolio showcases my growth in programming, software engineering, software architecture, operating platforms, database management, software security, Agile methodologies, and problem-solving.
 
 ---
 
@@ -21,6 +21,33 @@ This portfolio showcases my growth in programming, software engineering, databas
 - Modular Design
 - Debugging
 - Git & GitHub
+
+---
+
+## CS 230 – Operating Platforms
+
+**Project:** The Gaming Room – Draw It or Lose It
+
+[View Course Artifacts and Portfolio Reflection](./CS230)
+
+Developed a comprehensive software design document for a cross-platform, web-based gaming application. Evaluated operating platforms and recommended a scalable, secure, Linux-based client/server architecture.
+
+The project incorporates object-oriented design patterns, distributed systems, memory and storage management, network communication, and security best practices.
+
+**Skills Learned**
+
+- Java Programming
+- Software Architecture and Design
+- UML Class Diagrams
+- Singleton and Iterator Design Patterns
+- Operating System Evaluation
+- Cross-Platform Software Development
+- RESTful Web Services
+- Authentication and Authorization
+- Memory and Storage Management
+- Distributed Systems and Networking
+- Cloud-Based Architecture
+- Technical Documentation
 
 ---
 
@@ -138,6 +165,23 @@ The dashboard includes database-driven rescue filters, an interactive data table
 - Software Testing and Quality Assurance
 - Modular Programming
 - Client/Server Development
+- Software Architecture and Design
+- Object-Oriented Design Patterns
+- UML Modeling
+- Cross-Platform Development
+- RESTful Web Services
+- Distributed Systems
+- Technical Documentation
+
+### Operating Systems and Infrastructure
+
+- Windows, macOS, and Linux
+- Operating System Architecture
+- Memory and Storage Management
+- Cloud-Based Architecture
+- Network Communication
+- Authentication and Authorization
+- Scalability and Resource Management
 
 ### Tools and Technologies
 
@@ -149,6 +193,8 @@ The dashboard includes database-driven rescue filters, an interactive data table
 - Plotly
 - pandas
 - PyMongo
+- Dropwizard
+- Apache Maven
 
 ### Project Management and Leadership
 
@@ -165,7 +211,6 @@ The dashboard includes database-driven rescue filters, an interactive data table
 
 As I continue through the SNHU Computer Science program, I will add projects from:
 
-- CS 230 – Operating Platforms
 - CS 360 – Mobile Architecture and Programming
 - CS 370 – Current and Emerging Trends in Computer Science
 - CS 465 – Full Stack Development
