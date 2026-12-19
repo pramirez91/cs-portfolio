@@ -189,9 +189,9 @@ The project emphasized modular software development, database integration, maint
 
 **Project:** Pirate Intelligent Agent – Deep Q-Learning
 
-[View Course Artifacts and Portfolio Reflection](./CS-370)
+[View Course Artifacts and Portfolio Reflection](./CS370)
 
-[View Jupyter Notebook](./CS-370/Ramirez_Pedro_ProjectTwo.ipynb)
+[View Jupyter Notebook](./CS370/Ramirez_Pedro_ProjectTwo.ipynb)
 
 Developed an intelligent agent using deep reinforcement learning to navigate an 8x8 treasure hunt maze. Implemented a deep Q-learning algorithm that enables the agent to learn through experience, balance exploration and exploitation, and identify successful paths to the treasure.
 
